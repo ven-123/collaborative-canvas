@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#toolbar {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background: white;
+  padding: 8px;
+  border-radius: 6px;
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+  align-items: center;
+}
+
+canvas {
+  display: block;
+  cursor: crosshair;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button.selected {
+  background-color: #28a745;
+}
+
+button.selected:hover {
+  background-color: #218838;
+}
+
+#colorPicker {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+#usersPanel {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: white;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  z-index: 10;
+  min-width: 140px;
+}
+
+#usersPanel strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+#usersList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#usersList li {
+  margin-bottom: 4px;
+}
